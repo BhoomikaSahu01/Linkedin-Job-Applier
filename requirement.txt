@@ -1,0 +1,41 @@
+selenium
+pandas
+python-dotenv
+
+from selenium import webdriver
+from selenium.webdriver.chrome.options import Options
+
+# Create Chrome options
+options = Options()
+
+# Open Chrome browser
+driver = webdriver.Chrome(options=options)
+
+# Open a website
+driver.get("https://www.google.com")
+
+# Print website title
+print(driver.title)
+
+# Close browser
+driver.quit()
+
+LinkedIn_Job_Applier/
+│
+├── venv/
+│
+├── data/
+│   └── applications.csv
+│
+├── resume/
+│   └── my_resume.pdf
+│
+├── screenshots/
+│
+├── main.py
+├── job_search.py
+├── tracker.py
+├── gui.py
+├── resume_manager.py
+├── requirements.txt
+└── .env
